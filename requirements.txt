@@ -1,0 +1,8 @@
+streamlit
+SpeechRecognition
+pyttsx3
+google-genai
+pandas
+python-dotenv
+pyaudio
+imageio-ffmpeg

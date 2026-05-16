@@ -1,0 +1,16 @@
+# Ignore testing scripts and generated audio folders
+test_audio/
+generate_test_audio.py
+generate_demo_audio.py
+
+# Ignore persistent data logs
+data/conversation_log.csv
+
+# Python standard ignores
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+env/
+virtenv/
